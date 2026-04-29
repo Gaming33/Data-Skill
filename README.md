@@ -99,4 +99,8 @@ python analyze.py examples/showcase_financial_pl_data.csv
 
 ## 当前状态
 
-这是一个个人日常工作 skill 集合，内容会随实际工作流迭代。仓库暂未指定开源许可证；如需允许他人复用、分发或修改，建议补充 `LICENSE` 文件。
+这是一个个人日常工作 skill 集合，内容会随实际工作流迭代。
+
+## License
+
+This repository is licensed under the MIT License. See `LICENSE` for details.
